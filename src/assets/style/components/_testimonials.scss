@@ -1,0 +1,163 @@
+.testimonials {
+    padding: 10rem 8rem;
+
+    @media($tablet) {
+        padding: 4rem 2rem;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 56px;
+
+        @media($tablet) {
+            margin-bottom: 20px;
+        }
+
+
+
+        &-btn {
+            @extend %btngray;
+
+            @media ($tablet) {
+                width: 100%;
+            }
+        }
+
+        &-title {
+            @include h2();
+
+            @media ($tablet) {
+                font-size: 27px;
+            }
+
+            @media ($phone) {
+                font-size: 23px;
+            }
+        }
+    }
+
+    &__member {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+        @media ($tablet) {
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        @media ($phone) {
+            gap: 17px;
+        }
+
+        &__reviews {
+            width: 100%;
+            background-color: $white;
+            width: 650px;
+            height: 346px;
+            padding: 40px;
+            border-radius: 32px;
+            border: 1px solid $border;
+            box-shadow: 6px 6px 6px 0px rgba(0, 0, 0, 0.25);
+            display: flex;
+            justify-content: space-between;
+            flex-direction: column;
+
+            @media ($tablet) {
+                width: 100%;
+                height: 100%;
+                padding: 20px;
+                flex-direction: row-reverse;
+                gap: 23px;
+                align-items: center;
+            }
+
+
+
+
+            @media ($phone) {
+                gap: 10px;
+                width: 100%;
+                height: 100%;
+                padding: 15px;
+            }
+
+            &-desc {
+                @include h3();
+                text-align: center;
+                font-size: 20px;
+                line-height: 160%;
+
+                @media($tablet) {
+                    font-size: 16px;
+                    text-align: start;
+                }
+
+                @media($phone) {
+                    font-size: 11px;
+                    text-align: center;
+                }
+            }
+
+            &__client {
+                width: 95px;
+                height: 106px;
+                text-align: center;
+
+
+                &-image {
+                    width: 56px;
+                    height: 56px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    margin-bottom: 9px;
+
+                    @media ($tablet) {
+                        margin-bottom: 0;
+                    }
+
+                    @media($phone) {
+                        width: 45px;
+                        height: 45px;
+                    }
+
+                }
+
+                &-clientName {
+                    @include h3();
+                    font-size: 15px;
+                    font-weight: 900;
+                    margin-bottom: 5px;
+
+                    @media ($tablet) {
+                        font-size: 11px;
+                        margin-bottom: 0;
+                    }
+
+                    @media ($phone) {
+                        font-size: 10px;
+                        margin-bottom: 5px;
+                    }
+                }
+
+                &-memberDate {
+                    @include p3();
+                    font-size: 12px;
+                    color: $olive;
+
+                    @media ($tablet) {
+                        font-size: 8px;
+                    }
+
+                    @media ($phone) {
+                        font-size: 7px;
+                    }
+                }
+            }
+        }
+
+    }
+}

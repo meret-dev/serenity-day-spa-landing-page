@@ -1,0 +1,252 @@
+.offerings {
+    display: flex;
+    flex-direction: column;
+    padding: 10rem 8rem;
+    // border-bottom: 2px solid $border;
+
+    @media ($tablet) {
+        padding: 3.6rem 2rem;
+    }
+
+    @media ($phone) {
+        margin: 4rem 2rem;
+        padding: 0;
+        flex-direction: column;
+    }
+
+    &__items {
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem;
+        margin-bottom: 6.4rem;
+
+        @media ($tablet) {
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+
+
+        @media ($phone) {
+            margin-bottom: 3rem;
+        }
+
+        &__btn {
+            @extend %btngray;
+
+            @media ($tablet) {
+                width: 100%;
+            }
+
+            @media ($phone) {
+                width: 100%;
+            }
+
+        }
+
+        &__text {
+            display: flex;
+            flex-direction: row;
+
+            @media ($phone) {
+                flex-direction: column;
+            }
+
+            @media ($tablet) {
+                flex-direction: column;
+                align-items: center;
+            }
+
+
+            &-title {
+                @include h2();
+                width: 733px;
+
+                @media ($tablet) {
+                    width: 100%;
+                    font-size: 2.7rem;
+                    margin-bottom: 15px;
+                    text-align: center;
+                }
+
+                @media ($phone) {
+                    font-size: 17px;
+                    text-align: center;
+                    width: 100%;
+                    margin-bottom: 10px;
+                }
+            }
+
+
+            &-btn2 {
+                @extend %btn;
+                width: 19rem;
+                height: 4.9rem;
+                margin-top: auto;
+                margin-left: auto;
+
+                @media ($tablet) {
+                    width: 100%;
+                    margin: 0;
+                    height: 3.5rem;
+                }
+
+
+                @media ($phone) {
+                    width: 100%;
+                    height: 3rem;
+                }
+            }
+        }
+    }
+
+    &__services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 380px));
+        justify-content: space-between;
+
+
+
+        @media ($tablet) {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            justify-content: stretch;
+        }
+
+
+
+        @media ($phone) {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        &-card {
+            background-color: #ffffff;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            font-family: 'Georgia', serif;
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+
+
+
+
+            @media ($tablet) {
+                &:nth-child(3) {
+                    grid-column: 1/-1;
+                    justify-self: center;
+                    max-width: 380px;
+                    width: 100%;
+                }
+            }
+
+            @media ($phone) {
+                max-width: 100%;
+            }
+
+            &-image {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                display: block;
+
+
+
+                @media ($phone) {
+                    max-width: 100%;
+                }
+            }
+
+
+
+            &__items {
+                padding: 24px;
+                display: flex;
+                flex-direction: column;
+                flex-grow: 1;
+
+                @media ($phone) {
+                    padding: 6px 24px;
+                    text-align: center;
+                }
+
+                &__title {
+                    @include h3();
+                    font-size: 1.9rem;
+                    color: #2c2c2c;
+                    margin: 0 0 8px 0;
+
+                    @media ($phone) {
+                        margin-top: 5px;
+                        font-size: 1.6rem;
+                    }
+                }
+
+                &__meta {
+                    font-family: system-ui, sans-serif;
+                    font-size: 1.4rem;
+                    color: #C09975;
+                    margin-bottom: 16px;
+
+                    @media($phone) {
+                        margin-bottom: 0;
+                    }
+
+                    .dot {
+                        margin: 0 6px;
+                    }
+
+                    .price {
+                        color: #526b5c;
+                        font-weight: 600;
+                    }
+                }
+            }
+
+            &__description {
+                @include p3();
+                line-height: 1.5;
+                color: #665E5A;
+                margin: 0 0 24px 0;
+                padding: 0 24px;
+
+
+                @media ($phone) {
+                    font-size: 11px;
+                    text-align: center;
+                    margin: 0 0 10px;
+                }
+            }
+
+            &__footer {
+                margin-top: auto;
+                border-top: 1px solid $border;
+                padding: 16px;
+                text-align: center;
+
+                &-btn {
+                    @include p3();
+                    font-weight: 600;
+                    text-decoration: none;
+                    color: $olive;
+
+                    @media ($phone) {
+                        text-align: center;
+                        font-size: 10px;
+                    }
+                }
+
+                .arrow::after {
+                    @extend %arrow;
+                }
+            }
+        }
+
+        &-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 30px rgba(0, 0, 0, 0.08);
+        }
+    }
+}

@@ -1,0 +1,29 @@
+@import './utils';
+@import './components';
+
+
+
+.container { 
+    padding: 0 8rem;
+}
+
+
+.h1 {
+    @include h1();
+}
+
+.h2 {
+    @include h2();
+}
+
+.h3 {
+    @include h3();
+}
+
+.p1 {
+    @include p1();
+}
+
+.p2 {
+    @include p2();
+}

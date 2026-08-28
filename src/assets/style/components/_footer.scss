@@ -1,0 +1,167 @@
+.footer {
+    padding: 80px 80px 40px 80px;
+    background-color: $primaryColor;
+
+    color: $gray;
+
+    @media ($tablet) {
+        padding: 40px;
+    }
+
+    @media ($phone) {
+        padding: 40px 20px;
+    }
+
+    &__items {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-bottom: 64px;
+
+        @media ($phone) {
+            flex-direction: column;
+        }
+
+        &__box1 {
+            display: flex;
+            flex-direction: column;
+            width: 405px;
+            gap: 24px;
+
+            @media ($phone) {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            &-logo {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+
+                &-title {
+                    font-family: $secondaryFont;
+                    font-size: 22px;
+                }
+            }
+
+            &-desc {
+                @include p3();
+                line-height: 160%;
+                color: $footerColor;
+            }
+
+            &-social {
+
+                display: flex;
+                align-items: center;
+                gap: 1.6rem;
+
+                &-icon {
+
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 50%;
+                    background-color: #3D3734;
+                    color: $white;
+                    font-size: 1.2rem;
+                    text-decoration: none;
+                    transition: all 0.3s ease;
+
+                    &:hover {
+                        background-color: #5b6e58;
+                        color: #ffffff;
+                        transform: translateY(-2px);
+                    }
+                }
+            }
+        }
+
+        &__box2 {
+            display: flex;
+            flex-direction: row;
+            gap: 48px;
+
+            @media ($tablet) {
+                flex-direction: column;
+            }
+
+            @media ($phone) {
+                flex-direction: row;
+                gap: 20px;
+            }
+
+            &__content {
+
+                &-title {
+                    @include h3();
+                    font-size: 13px;
+                    font-family: 'manrope';
+                    text-transform: uppercase;
+                    color: $gray;
+                    margin-bottom: 20px;
+
+                    @media ($phone) {
+                        font-size: 10px;
+                    }
+
+                }
+
+                &__hours {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 8px;
+
+                    &-text {
+                        @include p3();
+                        color: #A49D9A;
+                    }
+                }
+            }
+
+            &__contacts {
+                display: flex;
+                flex-direction: column;
+
+                &-title {
+                    @include h3();
+                    font-size: 13px;
+                    font-family: 'manrope';
+                    text-transform: uppercase;
+                    color: $gray;
+                    margin-bottom: 20px;
+                }
+
+                &__location {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 8px;
+
+                    &-text {
+                        @include p3();
+                        color: #A49D9A;
+                    }
+                }
+            }
+        }
+    }
+
+    &__rights {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        @include p3();
+        color: #807875;
+        font-size: 1.3rem;
+        border-top: 1px solid #3D3734;
+        padding-top: 32px;
+
+        &__second {
+            display: flex;
+            flex-direction: row;
+            gap: 24px;
+        }
+    }
+}

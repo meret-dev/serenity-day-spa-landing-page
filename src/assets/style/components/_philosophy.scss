@@ -1,0 +1,176 @@
+.philosophy {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10rem 8rem;
+
+    @media($tablet) {
+        padding: 3rem 2rem;
+        flex-direction: row;
+        justify-content: stretch;
+        align-items: center;
+        gap: 15px;
+    }
+
+    @media($phone) {
+        flex-direction: column-reverse;
+        padding-top: 1rem;
+    }
+
+    &__image {
+        position: relative;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 25px;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('../images/7.png');
+            background-position: center;
+            border-radius: 24rem;
+            filter: blur(20px);
+            opacity: 0;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            z-index: 1;
+        }
+
+        &:hover {
+            &::before {
+                opacity: 0.6;
+                transform: translateY(8px);
+            }
+
+            .philosophy__image-img {
+                transform: translateY(-5px);
+            }
+        }
+
+
+        &-img {
+            width: 515px;
+            height: 620px;
+            border-top-left-radius: 24px;
+            border-top-right-radius: 24px;
+            border-bottom-left-radius: 240px;
+            border-bottom-right-radius: 240px;
+            transition: filter 0.3s ease, transform 0.3s ease;
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            transition: transform 0.3s ease;
+
+
+
+
+            @media ($tablet) {
+                width: 300px;
+                height: 100%;
+            }
+
+            @media ($phone) {
+                width: 300px;
+                height: 100%;
+            }
+        }
+
+
+
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        max-width: 733px;
+
+        @media ($tablet) {
+            max-width: 100%;
+            gap: 13px;
+        }
+
+        &-btn {
+            @extend %btngray;
+
+            @media ($tablet) {
+                width: 100%;
+            }
+        }
+
+        &-title {
+            @include h2();
+
+            @media ($tablet) {
+                width: 100%;
+                margin-bottom: 15px;
+                font-size: 2.7rem;
+            }
+
+            @media ($phone) {
+                width: 100%;
+                font-size: 17px;
+                text-align: center;
+                margin-bottom: 0;
+            }
+
+        }
+
+        &-text {
+            @include p2();
+            font-size: 16px;
+            line-height: 170%;
+            font-weight: 400;
+
+            @media ($tablet) {
+                font-size: 1.2rem;
+            }
+
+            @media ($phone) {
+                font-size: 1rem;
+                text-align: center;
+            }
+        }
+
+        &__bonus {
+            display: flex;
+            flex-direction: column;
+            margin-left: 47px;
+
+
+            &-title {
+                @include h3();
+                font-size: 18px;
+
+                @media ($phone) {
+                    font-size: 12px;
+                }
+            }
+
+            &-desc {
+                @include p2();
+                line-height: 150%;
+                font-size: 14px;
+
+                @media($tablet) {
+                    font-size: 10px;
+                }
+
+                @media ($phone) {
+                    font-size: 9px;
+                }
+            }
+
+            &::before {
+                content: '\f14a';
+                font-family: FontAwesome;
+                font-size: 24px;
+                display: inline-block;
+                margin-left: -45px;
+                margin-bottom: -25px;
+                color: $olive;
+            }
+        }
+    }
+}

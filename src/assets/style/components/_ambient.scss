@@ -1,0 +1,98 @@
+.ambient {
+    padding: 10rem 8rem;
+    border-bottom: 2px solid $border;
+
+    @media ($tablet) {
+        padding: 3rem 2rem;
+    }
+
+    @media ($phone) {
+        padding-top: 1rem;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 56px;
+
+        @media ($tablet) {
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        @media ($phone) {
+            margin-bottom: 10px;
+        }
+
+        &-btn {
+            @extend %btngray;
+
+            @media ($tablet) {
+                width: 100%;
+            }
+        }
+
+        &-title {
+            @include h2();
+
+            @media ($tablet) {
+                font-size: 27px;
+                text-align: center;
+            }
+
+            @media ($phone) {
+                font-size: 17px;
+            }
+
+        }
+    }
+
+    &__gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 24px;
+        max-width: auto;
+        margin: 0 auto;
+
+        @media ($tablet) {
+            gap: 12px;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 24px;
+            display: block;
+
+            @media ($tablet) {
+                height: 200px;
+            }
+
+            @media ($phone) {
+                height: 84px;
+                border-radius: 15px;
+            }
+        }
+
+
+        .img-wide-left {
+            grid-column: span 7;
+        }
+
+        .img-narrow-right {
+            grid-column: span 5;
+        }
+
+
+        .img-narrow-left {
+            grid-column: span 4;
+        }
+
+        .img-wide-right {
+            grid-column: span 8;
+        }
+    }
+}

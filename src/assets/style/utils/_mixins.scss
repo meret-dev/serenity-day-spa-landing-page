@@ -1,0 +1,113 @@
+@mixin h1 ($color: $primaryColor) {
+    font-size: 5.6rem;
+    font-family: 'playfair';
+    color: $color;
+    line-height: 110%;
+
+}
+
+@mixin h2 ($color: $primaryColor) {
+    color: $color;
+    font-size: 4rem;
+    font-family: 'playfair';
+    line-height: 120%;
+
+}
+
+@mixin h3 ($color: $primaryColor) {
+    color: $color;
+    font-family: 'playfair';
+    font-size: 2.2rem;
+}
+
+@mixin p1($color: $primaryColor) {
+    color: $color;
+    font-size: 2rem;
+}
+
+@mixin p2 ($color: $primaryColor) {
+    color: $color;
+    font-size: 1.8rem;
+}
+
+@mixin p3 ($color: $primaryColor) {
+    color: $color;
+    font-size: 1.4rem;
+    font-family: 'manrope';
+}
+
+%btngray {
+    width: 14.7rem;
+    height: 2.8rem;
+    padding: 0.6rem 0;
+    border-radius: 10rem;
+    text-align: center;
+    border: 1px solid $olive;
+    background-color: $gray;
+    font-family: 'manrope';
+}
+
+%btngray:hover {
+    cursor: pointer;
+    user-select: none;
+    opacity: 0.6;
+}
+
+
+%btn {
+    border-radius: 10rem;
+    border: 1px solid $olive;
+    background-color: transparent;
+    font-family: 'manrope';
+    font-weight: 600;
+    text-align: center;
+
+}
+
+%btn:hover {
+    cursor: pointer;
+    user-select: none;
+    opacity: 0.6;
+}
+
+%card {
+    background-color: $white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid $border;
+}
+
+%cardImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+%card__items {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+%card__title {
+    @include h3();
+    font-size: 1.9rem;
+    color: #2c2c2c;
+    margin: 0 0 8px 0;
+}
+
+%card__meta {
+    font-family: 'manrope';
+    font-size: 1.4rem;
+    color: #C09975;
+    margin-bottom: 16px;
+}
+
+%arrow {
+    content: '\f061';
+    font-family: FontAwesome;
+    margin-left: 1rem;
+}

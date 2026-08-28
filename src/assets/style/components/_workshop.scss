@@ -1,0 +1,247 @@
+.workshop {
+    padding: 10rem 8rem;
+
+    @media ($tablet) {
+        padding: 3.6rem 2rem;
+    }
+
+
+    &__items {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+        @media ($tablet) {
+            flex-direction: column;
+            justify-content: stretch;
+        }
+
+        &__desc {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 24px;
+
+            width: 515px;
+            height: 470px;
+
+            @media ($tablet) {
+                width: 100%;
+                height: 100%;
+                margin-bottom: 24px;
+                justify-content: stretch;
+                gap: 24px;
+            }
+
+            @media ($phone) {
+                gap: 12px;
+            }
+
+            &-btn {
+                @extend %btngray;
+
+                @media ($tablet) {
+                    width: 100%;
+                }
+            }
+
+            &-title {
+                @include h2();
+
+                @media ($tablet) {
+                    text-align: center;
+                    width: 100%;
+                    margin-bottom: 15px;
+                    font-size: 2.7rem;
+                }
+
+                @media ($phone) {
+                    text-align: center;
+                    font-size: 17px;
+                }
+            }
+
+            &-text {
+                @include p3();
+                font-size: 1.6rem;
+                line-height: 160%;
+
+
+                @media ($tablet) {
+                    text-align: center;
+                }
+
+                @media ($phone) {
+                    font-size: 10px;
+                }
+            }
+
+            &__box {
+                background-color: $gray;
+                border-radius: 2rem;
+                border-style: none;
+                max-height: 100%;
+                padding: 2.4rem;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+
+                @media ($phone) {
+                    padding: 16px;
+                }
+
+                &-text1 {
+                    @include p3();
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    margin-bottom: 12px;
+                }
+
+                &-text2 {
+                    @include h3();
+                    font-size: 1.8rem;
+                    line-height: 150%;
+
+                    @media ($phone) {
+                        font-size: 13px;
+                    }
+                }
+            }
+        }
+
+        &__card {
+            // height: 525px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 24px;
+
+
+            @media ($phone) {
+                flex-direction: column;
+                width: 100%;
+                object-fit: cover;
+            }
+
+            &__item {
+                height: auto;
+                display: flex;
+                max-width: 733px;
+                @extend %card;
+
+                transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                    box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+
+                &:hover {
+                    transform: translateY(-10px);
+                    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.08);
+                }
+
+                @media($phone) {
+                    flex-direction: column;
+                }
+
+
+                &-image {
+                    width: 220px;
+                    flex-shrink: 0;
+
+                    @media ($phone) {
+                        width: 100%;
+                    }
+
+                    .cardImage {
+                        @extend %cardImage;
+                    }
+                }
+
+                &__elements {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: flex-start;
+                    gap: 16px;
+                    padding: 3.3rem;
+                    flex: 1;
+
+                    @media ($phone) {
+                        padding: 2.5rem 3.3rem;
+                    }
+
+
+
+                    &__header {
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: space-between;
+
+
+                        @media ($phone) {
+                            flex-direction: column;
+                            align-items: center;
+                            gap: 10px;
+                            max-width: 100%;
+                        }
+
+                        &-date {
+                            font-weight: 700;
+                            font-family: 'manrope';
+                            font-size: 1.3rem;
+                            color: #C09975;
+                            text-transform: uppercase;
+                            display: flex;
+                            align-items: center;
+                        }
+
+                        &-btn {
+                            @extend %btngray;
+                            border-color: transparent;
+                            max-width: 110px;
+                            height: 23px;
+                            font-size: 1.1rem;
+
+                            @media ($phone) {
+                                max-width: 100%;
+                            }
+                        }
+                    }
+
+                    &__text {
+                        display: flex;
+                        flex-direction: column;
+                        // justify-content: space-between;
+                        gap: 12px;
+
+                        &-title {
+                            @include h3();
+                            font-size: 2rem;
+
+                            @media ($phone) {
+                                font-size: 1.6rem;
+                            }
+                        }
+
+
+                        &-desc {
+                            @include p3();
+                            line-height: 150%;
+                        }
+
+                        &-link {
+                            @include p3();
+                            font-weight: 600;
+                            text-decoration: none;
+                            color: $olive;
+                            margin-top: auto;
+                            // padding-top: 12px;
+
+                            &::after {
+                                @extend %arrow;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
